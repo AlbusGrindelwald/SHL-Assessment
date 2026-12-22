@@ -1,0 +1,13 @@
+# The workspace is private and contains large competition data, model caches,
+# derived features, checkpoints, and evaluation outputs. Ignore these by default.
+*
+
+# Allow Git to traverse folders so Markdown documentation can be included.
+!*/
+
+# Project handoff files: Markdown docs, the Baseline 3 Colab notebook,
+# the root submission, and this ignore policy.
+!*.md
+!/.gitignore
+!/baseline3_phase1_colab.ipynb
+!/submission.csv
